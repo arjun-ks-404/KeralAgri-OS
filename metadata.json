@@ -1,0 +1,7 @@
+{
+  "name": "KeralAgri-OS",
+  "description": "Maya: Your expert Agricultural AI Consultant for Kerala's unique tropical landscape.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

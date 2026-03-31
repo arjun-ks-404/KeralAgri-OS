@@ -1,11 +1,19 @@
-<div align="center">
+# KeralAgri-OS
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Maya: Your expert Agricultural AI Consultant for Kerala's unique tropical landscape.
 
-  <h1>Built with AI Studio</h2>
+## Live Application
+You can access the live application here:
+[https://keralagri-os-912966310454.us-west1.run.app](https://keralagri-os-912966310454.us-west1.run.app)
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## About KeralAgri-OS
+KeralAgri-OS is a specialized AI platform designed to support farmers in Kerala. It features the **Maya Engine**, which provides:
+- **Crop Diagnostics**: Identify diseases like Quick Wilt in Pepper or Bud Rot in Coconut via image uploads.
+- **Localized Advice**: Organic and sustainable remedies specific to Kerala's environment.
+- **Market Intelligence**: Real-time price tracking for Rubber (RSS4/5) and various spices.
+- **Multilingual Support**: Summaries in Malayalam followed by detailed English explanations.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Demo Video
+A demonstration of the Maya Engine in action is available. It showcases the multimodal diagnostic capabilities and the intuitive user interface designed for Kerala's agricultural community.
 
-</div>
+[Watch the Demo Video on Google Drive](https://drive.google.com/file/d/181vwdHFQgv0wolSxOQiIeAsCsjBiwWHC/view?usp=sharing)
